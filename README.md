@@ -30,9 +30,10 @@ Semua dalam **1 file** (`index.php`). Ringan. Offline. Cocok untuk Termux.
 
 ---
 
-╔════════════════════════════════════════╗
-║           STEP 1    Install                   ║
-╚════════════════════════════════════════╝
+╔════════════════════════════════════════════╗
+║              STEP 1                        ║
+║              Install                       ║
+╚════════════════════════════════════════════╝
 
 pkg update -y && pkg upgrade -y
 pkg install php python -y
@@ -51,7 +52,8 @@ php -v       # harus muncul PHP 8.x
 python -V    # harus muncul Python 3.x
 
 ╔════════════════════════════════════════════╗
-║           STEP 2         Buat File                 ║
+║              STEP 2                        ║
+║              Buat File                     ║
 ╚════════════════════════════════════════════╝
 
 mkdir -p ~/zip-deployer && cd ~/zip-deployer
@@ -63,7 +65,8 @@ ls -la
 # harus ada index.php
 
 ╔════════════════════════════════════════════╗
-║              STEP 3           Jalankan             ║
+║              STEP 3                        ║
+║              Jalankan                      ║
 ╚════════════════════════════════════════════╝
 
 cd ~/zip-deployer
